@@ -1,0 +1,27 @@
+[project]
+name = "ai-knowledge-base"
+version = "1.0.0"
+description = "AI-Powered Knowledge Base with RAG pipeline"
+authors = [
+    {name = "Harshit Bhalla", email = "harshitbiitdelhi@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "streamlit>=1.28.1",
+    "sentence-transformers>=2.2.2",
+    "faiss-cpu>=1.9.0",
+    "numpy>=1.24.3",
+    "PyMuPDF>=1.23.0",
+    "transformers>=4.21.0",
+    "torch>=1.12.0",
+]
+
+[project.scripts]
+kb = "main:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+]
