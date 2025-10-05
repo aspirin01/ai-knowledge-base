@@ -51,6 +51,9 @@ uploads/
 vector_db/
 faiss_index*
 *.log
+*.mov
+*.mp4
+*.avi
 
 # uv
 .uv/

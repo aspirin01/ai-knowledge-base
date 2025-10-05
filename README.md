@@ -49,7 +49,6 @@ A local RAG (Retrieval-Augmented Generation) system for document search and AI-p
 ├── rag_pipeline.py        # RAG pipeline & answer generation
 ├── config.py             # Configuration settings
 ├── pyproject.toml        # Project dependencies
-├── sample_docs/          # Sample documents for testing
 ├── uploads/              # Uploaded documents storage
 └── vector_db/            # FAISS vector database
 ```
@@ -103,21 +102,14 @@ The system automatically detects when queries are irrelevant to uploaded documen
 - **No results**: Check if documents are uploaded and relevant to your query
 - **Index issues**: Delete `vector_db/` folder and restart to rebuild index
 
-## Sample Documents
-
-The system includes sample documents for testing:
-- `python_best_practices.md` - Python coding guidelines
-- `fastapi_guide.md` - FastAPI framework guide
-- `ml_fundamentals.md` - Machine learning basics
-
 ## Example Queries
 
-**Relevant to sample documents:**
+**Relevant to Python documentation:**
 - "What is multi-threading in Python?"
-- "How does FastAPI work?"
-- "Explain machine learning concepts"
+- "How does AsyncZip work?"
+- "Explain Python modules and packages"
 
 **Irrelevant queries (will be filtered):**
 - "What's the weather today?"
 - "How to cook pasta?"
-- "Stock market prices"# ai-knowledge-base
+- "Stock market prices"
